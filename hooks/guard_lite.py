@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Guardrail Hooks Lite - a free PreToolUse hook for Claude Code that blocks the four
-most destructive AI-agent commands. Northline Systems · MIT License.
+most destructive AI-agent commands. Northline Systems · Free Sampler License.
 Pro version (Cursor + Codex, 11 rules, deep parsing, installer, doctor): https://payhip.com/b/lUqJY
 
 Reads Claude Code's hook JSON on stdin and answers with a deny decision when a rule matches.

@@ -2,7 +2,7 @@
 
 **Free PreToolUse hook for Claude Code.** One Python file, standard library only, runs on macOS, Linux and Windows. When your agent tries one of the four most destructive moves, the hook denies the tool call and tells the agent why.
 
-![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
+![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
 
 ## What it blocks
 
@@ -85,4 +85,4 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-MIT for this Lite version, see [LICENSE](LICENSE). Guardrail Hooks Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
+Free to use, modify and share (Northline Systems Free Sampler License, see [LICENSE](LICENSE)); not for resale. Guardrail Hooks Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
