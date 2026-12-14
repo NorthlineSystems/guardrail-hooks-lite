@@ -18,7 +18,7 @@ Safe things stay allowed: `rm -rf node_modules dist`, force push to a feature br
 ## Quick start (1 minute)
 
 ```bash
-git clone https://github.com/OWNER/guardrail-hooks-lite.git
+git clone https://github.com/NorthlineSystems/guardrail-hooks-lite.git
 mkdir -p your-project/.claude/hooks
 cp guardrail-hooks-lite/hooks/guard_lite.py your-project/.claude/hooks/
 python3 your-project/.claude/hooks/guard_lite.py --check "rm -rf ~"     # DENY | L1 recursive delete of ~
