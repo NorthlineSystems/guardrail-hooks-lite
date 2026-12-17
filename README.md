@@ -15,6 +15,15 @@
 
 Safe things stay allowed: `rm -rf node_modules dist`, force push to a feature branch, `cat .env.example`.
 
+## Short example
+
+```text
+$ python3 hooks/guard_lite.py --check "rm -rf ~"
+DENY | L1 recursive delete of ~
+$ python3 hooks/guard_lite.py --check "rm -rf node_modules dist"
+ALLOW | no rule matched
+```
+
 ## Quick start (1 minute)
 
 ```bash
@@ -70,7 +79,7 @@ Inside Claude Code the hook answers with `permissionDecision: "deny"` and a reas
 
 ## Lite vs Pro
 
-| | Lite (this repo, free) | [Guardrail Hooks Pro](https://payhip.com/b/lUqJY) |
+| | Lite (this repo, free) | Guardrail Hooks Pro |
 |---|:---:|:---:|
 | Claude Code | ✅ | ✅ |
 | Cursor and Codex CLI from the same policy file | | ✅ |
@@ -84,11 +93,17 @@ Inside Claude Code the hook answers with `permissionDecision: "deny"` and a reas
 | `doctor`: audits your settings (Bash(*) allow, bypassPermissions, Codex full access, missing .env deny) | | ✅ |
 | Decision log, 90 recorded replay payloads as tests | | ✅ |
 
-**[Pro version on the website →](https://northlinesystems.pages.dev/guardrail-hooks?utm_source=github&utm_medium=readme&utm_campaign=guardrail-hooks-lite)** · [Buy Pro on Payhip](https://payhip.com/b/lUqJY)
+Guardrail Hooks Pro details and purchase: see the primary link at the end of this README.
 
 ## Honest limits
 
 This is a safety net, not a security boundary. Lite does not unwrap `bash -c` or command substitution, so a wrapped command can slip past it. A determined process can bypass hooks. Keep backups and use least-privilege credentials. The hook format follows the public Claude Code hooks documentation as of December 2026.
+
+## Support
+
+Questions, bug reports or a false positive? Open an issue in this repository, or email northlinesystems@proton.me with the command you ran, the output (secrets masked) and your Python version. Please do not paste private code or credentials into a public issue.
+
+**Primary link: [Guardrail Hooks Pro: features and purchase](https://northlinesystems.pages.dev/guardrail-hooks?utm_source=github&utm_medium=readme&utm_campaign=guardrail-hooks-lite)**
 
 ## Tests
 
