@@ -17,10 +17,12 @@ Use this skill when setting up or verifying local command guardrails in a Claude
 
 ```bash
 mkdir -p .claude/hooks
-cp <path-to-this-repo>/hooks/guard_lite.py .claude/hooks/guard_lite.py
+cp <skill-dir>/scripts/guard_lite.py .claude/hooks/guard_lite.py
 ```
 
-2. Merge the `PreToolUse` hook from `examples/settings.json` into `.claude/settings.json` (do not overwrite existing settings).
+> `<skill-dir>` is the directory that contains this `SKILL.md` (for example `.claude/skills/guardrail-hooks-lite` after `npx skills add NorthlineSystems/guardrail-hooks-lite`). The script is bundled in `<skill-dir>/scripts/`, so no repository clone is needed. From a full clone, `<path-to-this-repo>/hooks/guard_lite.py` works the same.
+
+2. Merge the `PreToolUse` hook from `<skill-dir>/examples/settings.json` into `.claude/settings.json` (do not overwrite existing settings).
 
 3. Verify the rules locally with `--check`:
 
