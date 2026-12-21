@@ -4,6 +4,12 @@
 
 [![tests](https://github.com/NorthlineSystems/guardrail-hooks-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/NorthlineSystems/guardrail-hooks-lite/actions/workflows/tests.yml) ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
 
+## Install as an Agent Skill (Claude Code, Cursor, Codex)
+
+```bash
+npx skills add NorthlineSystems/guardrail-hooks-lite
+```
+
 ## What it blocks
 
 | Rule | Blocks | Example |
@@ -103,7 +109,7 @@ This is a safety net, not a security boundary. Lite does not unwrap `bash -c` or
 
 Questions, bug reports or a false positive? Open an issue in this repository, or email northlinesystems@proton.me with the command you ran, the output (secrets masked) and your Python version. Please do not paste private code or credentials into a public issue.
 
-**Primary link: [Guardrail Hooks Pro: features and purchase](https://northlinesystems.pages.dev/guardrail-hooks?utm_source=github&utm_medium=readme&utm_campaign=guardrail-hooks-lite)**
+**Primary link: [Guardrail Hooks Pro: features and purchase](https://payhip.com/b/lUqJY)** · [Product page](https://northlinesystems.pages.dev/guardrail-hooks?utm_source=github&utm_medium=readme&utm_campaign=guardrail-hooks-lite) · All 6 tools: [AI Coding Safety Bundle (€49)](https://payhip.com/b/Tj2sz)
 
 ## Tests
 

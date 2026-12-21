@@ -1,0 +1,21 @@
+{
+  "name": "guardrail-hooks-lite",
+  "version": "1.1.0",
+  "description": "Free PreToolUse guardrail hook for Claude Code that blocks destructive rm -rf, force pushes to protected branches, curl-pipe-shell, and secret file reads.",
+  "author": {
+    "name": "Northline Systems",
+    "email": "northlinesystems@proton.me",
+    "url": "https://northlinesystems.pages.dev/"
+  },
+  "homepage": "https://northlinesystems.pages.dev/guardrail-hooks",
+  "repository": "https://github.com/NorthlineSystems/guardrail-hooks-lite",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "guardrails",
+    "safety",
+    "pretooluse",
+    "security"
+  ]
+}
